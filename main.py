@@ -1,4 +1,9 @@
-"""Write the cat's one-line out-of-office auto-reply to /output/entry.txt."""
+"""Write the cat's one-line out-of-office auto-reply to /output/entry.txt.
+
+The joke mirrors a real out-of-office structure: the absence window
+(7 days), who is in charge (the cat), and the emergency contact
+(shake the treat bag twice), with every other message batted away.
+"""
 
 import os
 
